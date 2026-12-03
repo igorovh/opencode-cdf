@@ -455,10 +455,8 @@ export default Plugin.define({
           return
         }
 
-        const session = await context.client.session.create({
-          title: project.name,
-          location: { directory: projectPath },
-        })
+        // No title: OpenCode only generates one for sessions that still have the default title.
+        const session = await context.client.session.create({ location: { directory: projectPath } })
         context.data.session.invalidate(session.id)
         context.ui.router.navigate({ type: "session", sessionID: session.id })
         context.ui.toast.show({ title: "CDF", message: `Opened “${project.name}”.`, variant: "success" })
