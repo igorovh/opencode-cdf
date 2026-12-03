@@ -691,7 +691,6 @@ var tui_default = Plugin.define({
           return;
         }
         const session = await context.client.session.create({
-          title: project.name,
           location: {
             directory: projectPath
           }
