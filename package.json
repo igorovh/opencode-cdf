@@ -24,7 +24,7 @@
     "url": "https://github.com/igorovh/opencode-cdf/issues"
   },
   "type": "module",
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "private": true,
   "files": [
     "dist",
@@ -66,7 +66,7 @@
     "@opencode/plugin": "2.6.4",
     "@opentui/core": "0.9.19",
     "@opentui/solid": "0.9.19",
-    "@types/bun": "1.4.5",
+    "@types/bun": "1.5.0",
     "opencode-tui-recorder": "github:igorovh/opencode-tui-recorder#v0.1.0",
     "solid-js": "2.0.5",
     "typescript": "7.1.2"
